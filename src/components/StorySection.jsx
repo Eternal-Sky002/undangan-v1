@@ -14,7 +14,7 @@ export default function StorySection() {
             loading="lazy"
           />
           <p className="couple-role">MEMPELAI WANITA</p>
-          <h3>Novielia Alfianita, A.Md</h3>
+          <h3>Novielia Alfianita, A.Md.</h3>
           <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Atik</p>
           <a className="couple-instagram" href="https://www.instagram.com/novielialfnt/" target="_blank" rel="noreferrer">
             @novielialfnt <Icon name="arrow-up-right" />
@@ -29,7 +29,7 @@ export default function StorySection() {
             loading="lazy"
           />
           <p className="couple-role">MEMPELAI PRIA</p>
-          <h3>Wahyu Rio Mahendra, A.Md</h3>
+          <h3>Wahyu Rio Mahendra, A.Md.</h3>
           <p className="couple-family">Putra kedua dari Bapak Arifin dan Ibu Tri</p>
           <a className="couple-instagram" href="https://www.instagram.com/eternal_sky.kuro/" target="_blank" rel="noreferrer">
             @eternal_sky.kuro <Icon name="arrow-up-right" />
