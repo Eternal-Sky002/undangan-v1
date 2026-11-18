@@ -15,12 +15,12 @@ import RsvpSection from './components/RsvpSection.jsx';
 import { getInvitation } from './api.js';
 
 const SECTION_LINKS = [
-  { id: 'home', label: 'HOME', icon: '⌂' },
-  { id: 'story', label: 'KISAH', icon: '♥' },
-  { id: 'details', label: 'WAKTU & ACARA', icon: '◷' },
-  { id: 'gallery', label: 'FOTO', icon: '▧' },
-  { id: 'rsvp', label: 'RSVP', icon: '↗' },
-  { id: 'gift', label: 'GIFT', icon: '✉' },
+  { id: 'home', label: 'HOME', icon: 'house-heart' },
+  { id: 'story', label: 'KISAH', icon: 'heart' },
+  { id: 'details', label: 'WAKTU & ACARA', icon: 'calendar-event' },
+  { id: 'gallery', label: 'FOTO', icon: 'images' },
+  { id: 'rsvp', label: 'RSVP', icon: 'chat-heart' },
+  { id: 'gift', label: 'GIFT', icon: 'gift' },
 ];
 
 function App() {

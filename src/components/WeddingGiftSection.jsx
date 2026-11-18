@@ -1,3 +1,5 @@
+import { Icon } from './Icons.jsx';
+
 const bankAccounts = [
   { bank: 'BCA', accountNumber: '1913510066', accountName: 'NOVIELIA ALFIANITA' },
   { bank: 'Bank Mandiri', accountNumber: '9000038768876', accountName: 'NOVIELIA ALFIANITA' },
@@ -28,7 +30,7 @@ export default function WeddingGiftSection() {
           ))}
         </div>
       </div>
-      <a className="section-next" href="#home">BACK TO START <span aria-hidden="true">↑</span></a>
+      <a className="section-next" href="#home">BACK TO START <span><Icon name="chevron-up" /></span></a>
     </section>
   );
 }

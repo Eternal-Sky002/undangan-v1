@@ -64,9 +64,9 @@
 
 .text-link { display: inline-flex; gap: 10px; align-items: center; font-size: 8px; border-bottom: 1px solid var(--muted-blue); padding-bottom: 5px; }
 
-.dress-code { margin: 24px 0 0; display: flex; justify-content: center; gap: 12px; align-items: center; color: #73788a; font-size: 7px; }
+.dress-code { margin: 24px 0 0; display: flex; justify-content: center; gap: 12px; align-items: center; color: #73788a; font-size: 9px; }
 
-.dress-code > span:first-child { color: var(--muted-blue); font-size: 14px; }
+.dress-code > .bi { color: var(--muted-blue); font-size: 14px; }
 
 .dress-code strong { color: var(--navy); font-weight: 500; }
 

@@ -108,7 +108,7 @@
   .main-nav { gap: 8px; }
   .main-nav a { font-size: 9px; }
   .nav-cta { font-size: 7px; }
-  .nav-cta span { margin-left: 3px; }
+  .nav-cta .bi { margin-left: 3px; }
   .hero h1 { font-size: 62px; }
   .hero-date { letter-spacing: .04em; }
   .countdown-number { font-size: 32px; }

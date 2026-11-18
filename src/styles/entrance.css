@@ -48,7 +48,7 @@
   color: #c4c9d8;
 }
 
-.entrance-kicker svg { width: 13px; color: var(--cream); }
+.entrance-kicker .bi { color: var(--cream); font-size: 13px; }
 
 .entrance-art {
   position: relative;
@@ -80,13 +80,13 @@
 
 .entrance-overline span { margin: 0 7px; color: var(--cream); }
 
-.entrance-recipient { margin: 0 0 8px; color: var(--cream); font: 14px var(--mono); letter-spacing: .12em; }
+.entrance-recipient { margin: 0 0 8px; color: var(--cream); font: 12px var(--mono); letter-spacing: .12em; }
 
-.entrance-title { margin: 0; color: var(--paper); font-size: clamp(38px, 8vw, 59px); line-height: 1.04; letter-spacing: -.055em; font-weight: 600; }
+.entrance-title { margin: 0; color: var(--paper); font: 500 clamp(31px, 6vw, 43px)/1.14 var(--serif); letter-spacing: -.035em; }
 
 .entrance-title em { color: var(--cream); }
 
-.entrance-description { margin: 16px 0 24px; color: #c4c9d8; font-size: 13px; line-height: 1.8; }
+.entrance-description { max-width: 310px; margin: 14px auto 22px; color: #c4c9d8; font-size: 13px; line-height: 1.8; }
 
 .entrance-button {
   display: inline-flex;
@@ -111,13 +111,13 @@
 
 .entrance-button:focus-visible { outline: 2px solid white; outline-offset: 4px; }
 
-.entrance-button span:first-child { font-size: 8px; }
+.entrance-button .bi { font-size: 12px; }
 
 .entrance-hint { margin: 19px 0 0; color: #a9b1ca; font-size: 7px; }
 
 .entrance-hint span { padding: 0 6px; color: var(--cream); }
 
-.entrance-corner { position: absolute; color: #a9b1ca; font-size: 7px; }
+.entrance-corner { position: absolute; color: #a9b1ca; font: 8px var(--mono); letter-spacing: .12em; }
 
 .entrance-corner-top { top: 20px; left: 22px; }
 
@@ -129,8 +129,8 @@
   width: 140px;
   height: 172px;
   object-fit: cover;
-  border: 2px solid rgba(245, 232, 199, .8);
-  border-radius: 18px;
+  border: 3px solid rgba(245, 232, 199, .8);
+  border-radius: 50% 50% 14px 14px;
   box-shadow: 0 12px 35px rgba(0, 0, 0, .3);
 }
 

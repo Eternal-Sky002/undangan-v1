@@ -1,4 +1,4 @@
-import { PixelHeart } from './Icons.jsx';
+import { Icon } from './Icons.jsx';
 
 export default function GameEntrance({ recipientName, isEntering, onEnter }) {
   return (
@@ -18,23 +18,23 @@ export default function GameEntrance({ recipientName, isEntering, onEnter }) {
         <span className="link-hud-progress"><i /></span>
       </div>
       <div className="entrance-frame">
-        <p className="entrance-kicker"><PixelHeart /> A LOVE STORY, NEXT LEVEL</p>
+        <p className="entrance-kicker"><Icon name="heart-fill" /> A LOVE STORY, NEXT LEVEL</p>
         <div className="entrance-art" aria-hidden="true">
           <span className="entrance-orbit entrance-orbit-one" />
           <span className="entrance-orbit entrance-orbit-two" />
           <img
             className="entrance-anime"
-            src="https://plus.unsplash.com/premium_photo-1761929642510-be8d4bb29b06?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85"
             alt=""
           />
-          <span className="entrance-spark entrance-spark-one">✦</span>
-          <span className="entrance-spark entrance-spark-two">✳</span>
+          <Icon name="flower2" className="entrance-spark entrance-spark-one" />
+          <Icon name="heart-fill" className="entrance-spark entrance-spark-two" />
         </div>
         <p className="entrance-recipient">UNTUK {recipientName}</p>
         <p className="entrance-overline">NOVI <span>+</span> RIO</p>
         <h1 id="entrance-title" className="entrance-title">The next level<br /><em>starts here.</em></h1>
         <button className="entrance-button" type="button" disabled={isEntering} onClick={onEnter}>
-          <span aria-hidden="true">▶</span> {isEntering ? 'MEMASUKI PERMAINAN...' : 'MASUK KE PERMAINAN'} <span aria-hidden="true">↗</span>
+          <Icon name="play-fill" /> {isEntering ? 'MEMASUKI PERMAINAN...' : 'MASUK KE PERMAINAN'} <Icon name="arrow-up-right" />
         </button>
         <p className="entrance-hint">YOUR STORY STARTS HERE <span>·</span> 9 JANUARI 2027</p>
       </div>

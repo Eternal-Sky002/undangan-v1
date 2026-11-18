@@ -2,11 +2,9 @@
 
 .footer-brand { font-size: 15px; }
 
-.footer-brand svg { width: 14px; }
+.footer-brand .bi { font-size: 13px; }
 
 .site-footer > p { color: var(--muted-blue); font-size: 7px; }
-
-.site-footer > p span { color: #8b3e52; padding: 0 4px; }
 
 .back-top { color: var(--muted-blue); font-size: 7px; }
 

@@ -1,3 +1,5 @@
+import { Icon } from './Icons.jsx';
+
 export default function FloatingNav({ links, activeSection }) {
   return (
     <nav className="floating-nav" aria-label="Pindah bagian undangan">
@@ -9,7 +11,7 @@ export default function FloatingNav({ links, activeSection }) {
           aria-label={`Ke bagian ${label.toLowerCase()}`}
           aria-current={activeSection === id ? 'location' : undefined}
         >
-          <span className={`floating-nav-icon${id === 'details' ? ' floating-nav-icon-details' : ''}`} aria-hidden="true">{icon}</span>
+          <Icon name={icon} className={`floating-nav-icon${id === 'details' ? ' floating-nav-icon-details' : ''}`} />
           <span className="floating-nav-label">{label}</span>
         </a>
       ))}

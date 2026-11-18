@@ -23,7 +23,7 @@
 
 .hero-copy { align-self: center; position: relative; z-index: 1; padding-bottom: 26px; }
 
-.hero h1 { margin: 0; font-size: clamp(58px, 7.3vw, 106px); line-height: .89; letter-spacing: -.075em; font-weight: 600; }
+.hero h1 { margin: 0; font: 500 clamp(62px, 8vw, 112px)/.93 var(--serif); letter-spacing: -.055em; }
 
 .hero h1 em { color: var(--cream); letter-spacing: -.085em; }
 
@@ -79,7 +79,7 @@
 
 .hero-side-note { position: absolute; right: -3%; top: 48%; writing-mode: vertical-rl; font-size: 7px; color: #c4c9d8; }
 
-.hero-side-note span { color: var(--cream); font-size: 15px; margin-top: 10px; }
+.hero-side-note .bi { color: var(--cream); font-size: 15px; margin-top: 10px; }
 
 .hero-gamepad-one { top: 8%; right: 1%; transform: rotate(12deg); }
 

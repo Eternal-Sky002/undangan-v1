@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { GamepadIcon } from './Icons.jsx';
+import { Icon } from './Icons.jsx';
 
 const WEDDING_DATE = new Date('2027-01-09T08:00:00+07:00');
 
@@ -38,7 +38,7 @@ function Countdown() {
 export default function DetailsSection() {
   return (
     <section className="details section-pad" id="details">
-      <GamepadIcon className="gamepad-sprinkle details-gamepad" />
+      <Icon name="flower1" className="gamepad-sprinkle details-gamepad" />
       <div className="section-index"><span>02</span> EVENT SELECT</div>
       <div className="event-countdown">
         <div className="countdown-inner">
@@ -56,7 +56,7 @@ export default function DetailsSection() {
       <div className="event-grid">
         <article className="event-card">
           <div className="event-number">01 <span>WEDDING DAY</span></div>
-          <div className="event-icon" aria-hidden="true">✳</div>
+          <Icon name="flower2" className="event-icon" />
           <p className="eyebrow eyebrow-dark">SABTU, 9 JANUARI 2027</p>
           <div className="event-schedule">
             <div className="event-schedule-item">
@@ -70,11 +70,11 @@ export default function DetailsSection() {
           </div>
           <div className="event-rule" />
           <p className="event-venue"><strong>Rayz UMM Hotel Malang</strong><br />Jl. Raya Sengkaling No.1, Jetis, Mulyoagung, Kec. Dau, Kabupaten Malang, Jawa Timur</p>
-          <a className="text-link" href="https://maps.app.goo.gl/yCWkRzRGcQicqvW76" target="_blank" rel="noreferrer">BUKA PETA <span aria-hidden="true">↗</span></a>
+          <a className="text-link" href="https://maps.app.goo.gl/yCWkRzRGcQicqvW76" target="_blank" rel="noreferrer">BUKA PETA <Icon name="geo-alt" /><Icon name="arrow-up-right" /></a>
         </article>
       </div>
-      <p className="dress-code"><span>✳</span><strong>DATANG DENGAN SENYUM TERBAIKMU</strong></p>
-      <a className="section-next" href="#gallery">NEXT: PHOTO GALLERY <span aria-hidden="true">↓</span></a>
+      <p className="dress-code"><Icon name="flower1" /><strong>DATANG DENGAN SENYUM TERBAIKMU</strong></p>
+      <a className="section-next" href="#gallery">NEXT: PHOTO GALLERY <span><Icon name="chevron-down" /></span></a>
     </section>
   );
 }

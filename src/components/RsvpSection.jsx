@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { PixelHeart } from './Icons.jsx';
+import { Icon } from './Icons.jsx';
 import { createRsvp, listRsvps } from '../api.js';
 
 const RSVPS_PER_PAGE = 5;
@@ -93,7 +93,7 @@ export default function RsvpSection() {
 
   return (
     <section className="rsvp section-pad" id="rsvp">
-      <div className="rsvp-decoration" aria-hidden="true"><PixelHeart /><span>♥</span><PixelHeart /></div>
+      <div className="rsvp-decoration" aria-hidden="true"><Icon name="heart-fill" /><Icon name="flower1" /><Icon name="heart-fill" /></div>
       <div className="section-index"><span>04</span> JOIN THE PARTY</div>
       <div className="rsvp-content">
         <div className="rsvp-copy">
@@ -113,7 +113,7 @@ export default function RsvpSection() {
           <label htmlFor="guestMessage">UCAPAN &amp; DOA</label>
           <textarea id="guestMessage" name="guestMessage" rows="4" maxLength="300" placeholder="Tuliskan ucapan atau doa terbaikmu..." required />
           <button className="button button-light" type="submit" disabled={isSubmitting}>
-            {isSubmitting ? 'MENGIRIM...' : 'KIRIM KONFIRMASI'} <span aria-hidden="true">↗</span>
+            {isSubmitting ? 'MENGIRIM...' : 'KIRIM KONFIRMASI'} <Icon name="arrow-up-right" />
           </button>
           <p className="rsvp-message" role="status" aria-live="polite">{rsvpMessage}</p>
         </form>
@@ -130,7 +130,7 @@ export default function RsvpSection() {
             onClick={loadRsvps}
             disabled={isLoadingRsvps}
           >
-            {isLoadingRsvps ? 'MEMUAT...' : 'MUAT ULANG ↻'}
+            {isLoadingRsvps ? 'MEMUAT...' : <>MUAT ULANG <Icon name="arrow-repeat" /></>}
           </button>
         </div>
         {isLoadingRsvps ? (
@@ -138,7 +138,7 @@ export default function RsvpSection() {
         ) : rsvpsError ? (
           <div className="rsvp-guestbook-status" role="status">
             <p>{rsvpsError}</p>
-            <button className="rsvp-refresh" type="button" onClick={loadRsvps}>COBA LAGI ↻</button>
+            <button className="rsvp-refresh" type="button" onClick={loadRsvps}>COBA LAGI <Icon name="arrow-repeat" /></button>
           </div>
         ) : rsvps.length === 0 ? (
           <p className="rsvp-guestbook-status">Belum ada ucapan. Jadilah yang pertama mengirimkan doa!</p>
@@ -172,7 +172,7 @@ export default function RsvpSection() {
               onClick={() => setCurrentRsvpPage((page) => Math.max(1, page - 1))}
               disabled={currentRsvpPage === 1}
             >
-              ← SEBELUMNYA
+              <Icon name="chevron-left" /> SEBELUMNYA
             </button>
             <span aria-live="polite">
               Halaman {currentRsvpPage} dari {totalRsvpPages}
@@ -183,13 +183,13 @@ export default function RsvpSection() {
               onClick={() => setCurrentRsvpPage((page) => Math.min(totalRsvpPages, page + 1))}
               disabled={currentRsvpPage === totalRsvpPages}
             >
-              BERIKUTNYA →
+              BERIKUTNYA <Icon name="chevron-right" />
             </button>
           </nav>
         )}
       </div>
       <div className="rsvp-bottom"><span>PRESS START TO RSVP</span><span>PLAYER 01 + PLAYER 02 + YOU</span></div>
-      <a className="section-next" href="#gift">WEDDING GIFT <span aria-hidden="true">↓</span></a>
+      <a className="section-next" href="#gift">WEDDING GIFT <span><Icon name="chevron-down" /></span></a>
     </section>
   );
 }

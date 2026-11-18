@@ -1,4 +1,4 @@
-import { GamepadIcon } from './Icons.jsx';
+import { Icon } from './Icons.jsx';
 
 export default function HeroSection() {
   return (
@@ -9,7 +9,7 @@ export default function HeroSection() {
         <h1>THE NEXT<br /><em>LEVEL</em> IS<br />TOGETHER<span className="period">.</span></h1>
         <p className="hero-description">Satu kisah, dua pemain, dan petualangan baru yang dimulai bersama.</p>
         <a href="#story" className="button button-light">
-          MULAI PETUALANGAN <span aria-hidden="true">↓</span>
+          MULAI PETUALANGAN <Icon name="chevron-down" />
         </a>
         <figure className="hero-copy-photo">
           <img
@@ -22,10 +22,10 @@ export default function HeroSection() {
       </div>
 
       <div className="hero-art">
-        <div className="hero-spark spark-one" aria-hidden="true">✳</div>
-        <div className="hero-spark spark-two" aria-hidden="true">✦</div>
-        <GamepadIcon className="gamepad-sprinkle hero-gamepad-one" />
-        <GamepadIcon className="gamepad-sprinkle hero-gamepad-two" />
+        <Icon name="flower1" className="hero-spark spark-one" />
+        <Icon name="flower2" className="hero-spark spark-two" />
+        <Icon name="flower1" className="gamepad-sprinkle hero-gamepad-one" />
+        <Icon name="flower2" className="gamepad-sprinkle hero-gamepad-two" />
         <figure className="hero-photo-secondary">
           <img
             src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=85"
@@ -40,15 +40,15 @@ export default function HeroSection() {
           />
           <div className="pixel-card" aria-label="Novi dan Rio, pemain satu dan dua">
             <span className="pixel-card-label">THE PERFECT TEAM</span>
-            <div className="player-row"><span className="player-icon">N</span><span>NOVI</span><span className="player-heart">♥♥♥</span></div>
-            <div className="player-row"><span className="player-icon player-icon-alt">R</span><span>RIO</span><span className="player-heart">♥♥♥</span></div>
+            <div className="player-row"><span className="player-icon">N</span><span>NOVI</span><Icon name="heart-fill" className="player-heart" /></div>
+            <div className="player-row"><span className="player-icon player-icon-alt">R</span><span>RIO</span><Icon name="heart-fill" className="player-heart" /></div>
             <span className="pixel-card-footer">CO-OP MODE: ON</span>
           </div>
           <div className="photo-caption"><span>FIG. 01</span><span>OUR PLAYER SELECT</span></div>
         </div>
-        <div className="hero-side-note">A LOVE STORY IN GAME &amp; REAL LIFE <span>✳</span></div>
+        <div className="hero-side-note">A LOVE STORY IN GAME &amp; REAL LIFE <Icon name="flower1" /></div>
       </div>
-      <a className="scroll-cue" href="#story"><span /> NEXT: OUR STORY ↓</a>
+      <a className="scroll-cue" href="#story"><span /> NEXT: OUR STORY <Icon name="chevron-down" /></a>
     </section>
   );
 }

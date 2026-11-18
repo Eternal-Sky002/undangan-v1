@@ -1,3 +1,5 @@
+import { Icon } from './Icons.jsx';
+
 export default function GallerySection() {
   return (
     <section className="gallery" id="gallery">
@@ -25,7 +27,7 @@ export default function GallerySection() {
         </figure>
       </div>
       <p className="gallery-note"><span>+</span> MOMEN-MOMEN KECIL, KENANGAN BESAR <span>+</span></p>
-      <a className="section-next" href="#rsvp">NEXT: RSVP <span aria-hidden="true">↓</span></a>
+      <a className="section-next" href="#rsvp">NEXT: RSVP <span><Icon name="chevron-down" /></span></a>
     </section>
   );
 }
