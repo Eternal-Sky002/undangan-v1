@@ -58,6 +58,11 @@ export default function RsvpSection() {
       setRsvpMessage('Silakan pilih konfirmasi kehadiran.');
       return;
     }
+    const guestCount = Number(form.get('guestCount'));
+    if (!Number.isInteger(guestCount) || guestCount < 1) {
+      setRsvpMessage('Jumlah tamu harus berupa bilangan bulat minimal 1.');
+      return;
+    }
     const guestMessage = form.get('guestMessage')?.toString().trim();
     if (!guestMessage) {
       setRsvpMessage('Silakan isi ucapan atau doa terlebih dahulu.');
@@ -70,6 +75,7 @@ export default function RsvpSection() {
       await createRsvp({
         guest_name: guestName,
         attendance,
+        guest_count: guestCount,
         message: guestMessage,
       });
       setRsvpMessage(
@@ -110,6 +116,16 @@ export default function RsvpSection() {
             <option value="yes">Yes! Aku akan datang</option>
             <option value="no">Maaf, aku belum bisa hadir</option>
           </select>
+          <label htmlFor="guestCount">JUMLAH TAMU</label>
+          <input
+            id="guestCount"
+            name="guestCount"
+            type="number"
+            min="1"
+            step="1"
+            defaultValue="1"
+            required
+          />
           <label htmlFor="guestMessage">UCAPAN &amp; DOA</label>
           <textarea id="guestMessage" name="guestMessage" rows="4" maxLength="300" placeholder="Tuliskan ucapan atau doa terbaikmu..." required />
           <button className="button button-light" type="submit" disabled={isSubmitting}>
@@ -151,6 +167,9 @@ export default function RsvpSection() {
                   <span className={`rsvp-attendance rsvp-attendance-${rsvp.attendance}`}>
                     {rsvp.attendance === 'yes' ? 'HADIR' : 'BERHALANGAN'}
                   </span>
+                  {Number.isInteger(rsvp.guest_count) && (
+                    <span className="rsvp-guest-count">{rsvp.guest_count} orang</span>
+                  )}
                 </div>
                 <p>{rsvp.message}</p>
                 <time dateTime={rsvp.created_at}>

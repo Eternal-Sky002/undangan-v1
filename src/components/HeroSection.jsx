@@ -13,7 +13,7 @@ export default function HeroSection() {
         </a>
         <figure className="hero-copy-photo">
           <img
-            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=500&q=85"
+            src="/photos/hero.JPG"
             alt="Alya dan Bima menikmati waktu bersama"
           />
           <figcaption>PLAYER 01 + 02</figcaption>
@@ -28,22 +28,16 @@ export default function HeroSection() {
         <Icon name="flower2" className="gamepad-sprinkle hero-gamepad-two" />
         <figure className="hero-photo-secondary">
           <img
-            src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=85"
+            src="/photos/frame_kecil.JPG"
             alt="Potret pasangan untuk kenangan kecil di awal kisah mereka"
           />
           <figcaption>OUR FIRST SAVE</figcaption>
         </figure>
         <div className="hero-photo pixel-frame">
           <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85"
+            src="/photos/frame.JPG"
             alt="Pasangan pengantin merayakan hari istimewa mereka"
           />
-          <div className="pixel-card" aria-label="Novi dan Rio, pemain satu dan dua">
-            <span className="pixel-card-label">THE PERFECT TEAM</span>
-            <div className="player-row"><span className="player-icon">N</span><span>NOVI</span><Icon name="heart-fill" className="player-heart" /></div>
-            <div className="player-row"><span className="player-icon player-icon-alt">R</span><span>RIO</span><Icon name="heart-fill" className="player-heart" /></div>
-            <span className="pixel-card-footer">CO-OP MODE: ON</span>
-          </div>
           <div className="photo-caption"><span>FIG. 01</span><span>OUR PLAYER SELECT</span></div>
         </div>
         <div className="hero-side-note">A LOVE STORY IN GAME &amp; REAL LIFE <Icon name="flower1" /></div>

@@ -9,13 +9,13 @@ export default function StorySection() {
         <div className="couple-profile">
           <img
             className="couple-photo"
-            src="https://images.unsplash.com/photo-1489673446964-e1f989187ddc?q=80&w=810&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            src="/photos/wanita.JPG"
             alt="Foto mempelai wanita"
             loading="lazy"
           />
           <p className="couple-role">MEMPELAI WANITA</p>
           <h3>Novielia Alfianita, A.Md.</h3>
-          <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Atik</p>
+          <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Sri</p>
           <a className="couple-instagram" href="https://www.instagram.com/novielialfnt/" target="_blank" rel="noreferrer">
             @novielialfnt <Icon name="arrow-up-right" />
           </a>
@@ -24,7 +24,7 @@ export default function StorySection() {
         <div className="couple-profile">
           <img
             className="couple-photo"
-            src="https://plus.unsplash.com/premium_photo-1663076114560-3a8b98c43322?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+            src="/photos/pria.JPG"
             alt="Foto mempelai pria"
             loading="lazy"
           />

@@ -20,9 +20,6 @@
   .details-heading { margin-top: 42px; }
   .event-card { padding: 22px; }
   .gallery { padding-left: 5%; padding-right: 5%; }
-  .gallery-grid { height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gallery-photo-tall, .gallery-photo-wide, .gallery-photo-small, .gallery-photo-fourth { height: 250px; }
-  .gallery-photo-wide, .gallery-photo-fourth { height: 220px; }
   .gift-content { gap: 7%; }
 }
 
@@ -72,13 +69,6 @@
   .dress-code { flex-wrap: wrap; line-height: 1.8; gap: 7px; }
   .gallery { padding: 68px 20px 59px; }
   .gallery-heading .eyebrow { margin-top: 34px; }
-  .gallery-grid { height: auto; grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 31px; }
-  .gallery-photo { padding: 6px; }
-  .gallery-photo-tall { height: 230px; }
-  .gallery-photo-wide { height: 183px; }
-  .gallery-photo-small { height: 183px; }
-  .gallery-photo-fourth { height: 183px; }
-  .gallery-photo figcaption { font-size: 6px; line-height: 1.5; }
   .gallery-note { line-height: 1.7; font-size: 6px; margin-top: 28px; }
   .rsvp-content { grid-template-columns: 1fr; gap: 29px; padding: 40px 0 24px; }
   .rsvp-guestbook { margin: 30px 0 25px; }
@@ -94,7 +84,7 @@
   .back-top { font-size: 6px; }
   .entrance-frame { padding: 29px 20px 25px; }
   .entrance-art { width: 188px; height: 188px; margin: 21px auto 16px; }
-  .entrance-anime { width: 126px; height: 155px; }
+  .entrance-anime { width: 126px; height: 126px; }
   .entrance-corner { font-size: 6px; }
   .entrance-corner-top { top: 11px; left: 12px; }
   .entrance-corner-bottom { right: 12px; bottom: 11px; }

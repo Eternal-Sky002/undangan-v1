@@ -24,7 +24,7 @@ export default function GameEntrance({ recipientName, isEntering, onEnter }) {
           <span className="entrance-orbit entrance-orbit-two" />
           <img
             className="entrance-anime"
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85"
+            src="/photos/entrance.JPG"
             alt=""
           />
           <Icon name="flower2" className="entrance-spark entrance-spark-one" />

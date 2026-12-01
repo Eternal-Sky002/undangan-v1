@@ -78,6 +78,8 @@
 
 .rsvp-attendance-no { color: #c4c9d8; }
 
+.rsvp-guest-count { flex-shrink: 0; color: #a9b1ca; font-size: 9px; }
+
 .rsvp-decoration { position: absolute; display: flex; align-items: center; gap: 15px; right: 9%; top: 80px; color: rgba(245, 232, 199, .13); }
 
 .rsvp-decoration .bi { font-size: 26px; }
