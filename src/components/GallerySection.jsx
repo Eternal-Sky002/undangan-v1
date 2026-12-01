@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { Icon } from './Icons.jsx';
 
 const PHOTOS = [
-  { src: '/photos/gallery_1.JPG', alt: 'Potret pasangan dalam suasana hangat' },
-  { src: '/photos/gallery_2.JPG', alt: 'Momen romantis pasangan di alam terbuka' },
-  { src: '/photos/gallery_3.JPG', alt: 'Momen bahagia menjelang pernikahan' },
-  { src: '/photos/gallery_4.JPG', alt: 'Alya dan Bima menikmati waktu bersama' },
-  { src: '/photos/gallery_5.JPG', alt: 'Momen kebersamaan pasangan' },
-  { src: '/photos/gallery_6.JPG', alt: 'Kenangan indah pasangan' },
+  { src: '/photos/gallery_1.JPG' },
+  { src: '/photos/gallery_2.JPG' },
+  { src: '/photos/gallery_3.JPG' },
+  { src: '/photos/gallery_4.JPG' },
+  { src: '/photos/gallery_5.JPG' },
+  { src: '/photos/gallery_6.JPG' },
 ];
 
 export default function GallerySection() {
@@ -85,6 +85,7 @@ export default function GallerySection() {
               className={`gallery-slide-in gallery-slide-in-${slideDirection}`}
               src={PHOTOS[selectedPhoto].src}
               alt={PHOTOS[selectedPhoto].alt}
+              loading="lazy"
             />
           </button>
           <button className="gallery-carousel-arrow gallery-carousel-previous" type="button" onClick={showPrevious} aria-label="Previous photo">
