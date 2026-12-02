@@ -14,7 +14,7 @@
 
 .couple-photo-frame .couple-photo { display: block; width: 100%; height: 100%; margin: 0; padding: 0; object-fit: cover; border: 0; border-radius: 8px; box-shadow: none; }
 
-.couple-photo-bride { transform: scale(1.70); object-position: 50% 50%; }
+.couple-photo-bride { transform: translateX(20%) scale(1.50); object-position: 50% 50%; }
 
 .couple-role { margin: 0 0 8px; color: var(--muted-blue); font: 8px var(--mono); letter-spacing: .12em; }
 
