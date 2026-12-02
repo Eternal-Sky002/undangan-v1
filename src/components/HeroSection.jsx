@@ -14,9 +14,7 @@ export default function HeroSection() {
         <figure className="hero-copy-photo">
           <img
             src="/photos/hero.JPG"
-            alt="Alya dan Bima menikmati waktu bersama"
           />
-          <figcaption>PLAYER 01 + 02</figcaption>
         </figure>
         <p className="hero-date"><span className="status-dot" /> 9 JANUARI 2027 <span className="date-divider">/</span> MALANG, INDONESIA</p>
       </div>
@@ -29,16 +27,12 @@ export default function HeroSection() {
         <figure className="hero-photo-secondary">
           <img
             src="/photos/frame_kecil.JPG"
-            alt="Potret pasangan untuk kenangan kecil di awal kisah mereka"
           />
-          <figcaption>OUR FIRST SAVE</figcaption>
         </figure>
         <div className="hero-photo pixel-frame">
           <img
             src="/photos/frame.JPG"
-            alt="Pasangan pengantin merayakan hari istimewa mereka"
           />
-          <div className="photo-caption"><span>FIG. 01</span><span>OUR PLAYER SELECT</span></div>
         </div>
         <div className="hero-side-note">A LOVE STORY IN GAME &amp; REAL LIFE <Icon name="flower1" /></div>
       </div>

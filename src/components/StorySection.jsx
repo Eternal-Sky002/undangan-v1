@@ -7,12 +7,16 @@ export default function StorySection() {
       <div className="section-index"><span>01</span> PLAYER BACKSTORY</div>
       <div className="couple-intro" aria-label="Nama lengkap dan orang tua mempelai">
         <div className="couple-profile">
-          <img
-            className="couple-photo"
-            src="/photos/wanita.JPG"
-            alt="Foto mempelai wanita"
-            loading="lazy"
-          />
+          <div className="couple-photo-frame">
+            <div className="couple-photo-clip">
+              <img
+                className="couple-photo couple-photo-bride"
+                src="/photos/wanita.JPG"
+                alt="Foto mempelai wanita"
+                loading="lazy"
+              />
+            </div>
+          </div>
           <p className="couple-role">MEMPELAI WANITA</p>
           <h3>Novielia Alfianita, A.Md.</h3>
           <p className="couple-family">Putri tunggal dari Bapak Bambang dan Ibu Sri</p>
@@ -22,12 +26,16 @@ export default function StorySection() {
         </div>
         <span className="couple-ampersand" aria-hidden="true">&amp;</span>
         <div className="couple-profile">
-          <img
-            className="couple-photo"
-            src="/photos/pria.JPG"
-            alt="Foto mempelai pria"
-            loading="lazy"
-          />
+          <div className="couple-photo-frame">
+            <div className="couple-photo-clip">
+              <img
+                className="couple-photo couple-photo-groom"
+                src="/photos/pria.JPG"
+                alt="Foto mempelai pria"
+                loading="lazy"
+              />
+            </div>
+          </div>
           <p className="couple-role">MEMPELAI PRIA</p>
           <h3>Wahyu Rio Mahendra, A.Md.</h3>
           <p className="couple-family">Putra kedua dari Bapak Arifin dan Ibu Tri</p>

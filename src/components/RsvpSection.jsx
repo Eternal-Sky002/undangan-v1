@@ -6,6 +6,7 @@ const RSVPS_PER_PAGE = 5;
 
 export default function RsvpSection() {
   const [rsvpMessage, setRsvpMessage] = useState('');
+  const [attendance, setAttendance] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [rsvps, setRsvps] = useState([]);
   const [currentRsvpPage, setCurrentRsvpPage] = useState(1);
@@ -53,14 +54,14 @@ export default function RsvpSection() {
       return;
     }
 
-    const attendance = form.get('attendance')?.toString();
-    if (attendance !== 'yes' && attendance !== 'no') {
+    const rsvpAttendance = form.get('attendance')?.toString();
+    if (rsvpAttendance !== 'yes' && rsvpAttendance !== 'no') {
       setRsvpMessage('Silakan pilih konfirmasi kehadiran.');
       return;
     }
-    const guestCount = Number(form.get('guestCount'));
-    if (!Number.isInteger(guestCount) || guestCount < 1) {
-      setRsvpMessage('Jumlah tamu harus berupa bilangan bulat minimal 1.');
+    const guestCount = rsvpAttendance === 'no' ? 0 : Number(form.get('guestCount'));
+    if (rsvpAttendance === 'yes' && (!Number.isInteger(guestCount) || guestCount < 1 || guestCount > 4)) {
+      setRsvpMessage('Jumlah tamu harus dipilih antara 1 sampai 4.');
       return;
     }
     const guestMessage = form.get('guestMessage')?.toString().trim();
@@ -74,16 +75,17 @@ export default function RsvpSection() {
     try {
       await createRsvp({
         guest_name: guestName,
-        attendance,
+        attendance: rsvpAttendance,
         guest_count: guestCount,
         message: guestMessage,
       });
       setRsvpMessage(
-        attendance === 'yes'
+        rsvpAttendance === 'yes'
           ? `Terima kasih, ${guestName}! RSVP dan ucapanmu sudah kami terima. Sampai bertemu di hari bahagia kami!`
           : `Terima kasih sudah memberi kabar, ${guestName}. Ucapanmu sangat berarti untuk kami.`,
       );
       formElement.reset();
+      setAttendance('');
       setCurrentRsvpPage(1);
       loadRsvps();
     } catch (error) {
@@ -111,21 +113,22 @@ export default function RsvpSection() {
           <label htmlFor="guestName">NAMA KAMU</label>
           <input id="guestName" name="guestName" type="text" maxLength="120" placeholder="Tulis nama lengkap" required />
           <label htmlFor="attendance">KONFIRMASI KEHADIRAN</label>
-          <select id="attendance" name="attendance" defaultValue="" required>
+          <select id="attendance" name="attendance" value={attendance} onChange={(event) => setAttendance(event.target.value)} required>
             <option value="" disabled>Pilih konfirmasi kehadiran</option>
             <option value="yes">Yes! Aku akan datang</option>
             <option value="no">Maaf, aku belum bisa hadir</option>
           </select>
-          <label htmlFor="guestCount">JUMLAH TAMU</label>
-          <input
-            id="guestCount"
-            name="guestCount"
-            type="number"
-            min="1"
-            step="1"
-            defaultValue="1"
-            required
-          />
+          {attendance === 'yes' && (
+            <>
+              <label htmlFor="guestCount">JUMLAH TAMU</label>
+              <select id="guestCount" name="guestCount" defaultValue="1" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </>
+          )}
           <label htmlFor="guestMessage">UCAPAN &amp; DOA</label>
           <textarea id="guestMessage" name="guestMessage" rows="4" maxLength="300" placeholder="Tuliskan ucapan atau doa terbaikmu..." required />
           <button className="button button-light" type="submit" disabled={isSubmitting}>

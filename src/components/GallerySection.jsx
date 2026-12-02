@@ -8,6 +8,10 @@ const PHOTOS = [
   { src: '/photos/gallery_4.JPG' },
   { src: '/photos/gallery_5.JPG' },
   { src: '/photos/gallery_6.JPG' },
+  { src: '/photos/gallery_7.JPG' },
+  { src: '/photos/gallery_8.JPG' },
+  { src: '/photos/gallery_9.JPG' },
+  { src: '/photos/gallery_10.JPG' }
 ];
 
 export default function GallerySection() {
